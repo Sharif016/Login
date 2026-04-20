@@ -1,0 +1,32 @@
+body{
+    background-image: url(temp_image_174ED8BD-B4AF-4BF9-BA2D-6F390BA7DC4F.WEBP);
+    background-position: center;
+    background-size: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.for{
+    background-color: rgb(69, 117, 119);
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+    border-radius: 12px;
+}
+.for input{
+    padding: 10px;
+    width: 95%;
+    text-align: center;
+    border-radius: 3px solid;
+    margin: 10px;
+    font-size: 16px;
+}
+.for button{
+    width: 48%;
+    height: 30px;
+    margin: 10px;
+    
+}
